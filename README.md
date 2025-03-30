@@ -1,7 +1,9 @@
 1) requirements: openssl
 
 2) command to run codes with codes using openssl :
+   
    -> gcc -o parta parta.c -lcrypto -I/opt/homebrew/Cellar/openssl@3/3.4.1/include -L/opt/homebrew/Cellar/openssl@3/3.4.1/lib
+   
    -> ./parta.c
 
 3) Steps to analyze:
